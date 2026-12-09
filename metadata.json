@@ -1,0 +1,9 @@
+{
+  "name": "GiGs & Marketplace Map",
+  "description": "Interactive map with location search, user tracking, satellite toggle, Facebook-style Marketplace, GiGs, Seekers, notifications, and profile sections.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": []
+}

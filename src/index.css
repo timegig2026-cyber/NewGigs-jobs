@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+.custom-seeker-pin,
+.custom-gig-pin,
+.custom-market-pin,
+.user-face-location-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.custom-seeker-pin img,
+.custom-gig-pin img,
+.user-face-location-marker img {
+  max-width: none !important;
+  max-height: none !important;
+  display: block;
+}
+
+@keyframes floatTool {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-16px) rotate(8deg);
+  }
+}
+
